@@ -39,6 +39,7 @@ https://github.com/DRCL-USC/RL_augmented_MPC
 ## Training Tools
 
 https://github.com/fan-ziqi/rl_docker
+- [BotsTest AI Lab](https://ai.botstest.com/) - Free browser-based 3D robotics simulator with 74 official MuJoCo Menagerie robots, 35 3D scenes, 41 tiered tasks, and closed-loop PID/LQR/MPC/ADRC controllers.
 
 ## Deployment
 
